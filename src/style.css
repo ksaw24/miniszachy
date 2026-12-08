@@ -1,0 +1,119 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: Arial, sans-serif;
+	background: #eef2f5;
+}
+
+.app {
+	min-height: 100vh;
+	color: #203040;
+	background: #eef2f5;
+	transition: 0.2s;
+}
+
+.header {
+	background: #234b70;
+	color: white;
+	text-align: center;
+	padding: 28px 15px;
+}
+
+.header h1 {
+	margin: 0 0 8px;
+}
+
+main {
+	max-width: 1000px;
+	margin: 25px auto;
+	padding: 0 18px;
+}
+
+.top-buttons {
+	display: flex;
+	justify-content: flex-end;
+	align-items: flex-start;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+button {
+	background: #2876a8;
+	color: white;
+	border: 0;
+	border-radius: 6px;
+	padding: 10px 15px;
+	cursor: pointer;
+}
+
+button:hover {
+	background: #18577f;
+}
+
+.welcome,
+.fact {
+	background: white;
+	padding: 20px;
+	border-radius: 10px;
+	margin: 22px 0;
+}
+
+.players input {
+	width: 100%;
+	max-width: 400px;
+	padding: 11px;
+	border: 1px solid #b8c5cf;
+	border-radius: 6px;
+	font-size: 16px;
+}
+
+.cards {
+	display: grid;
+	gap: 15px;
+	margin-top: 18px;
+}
+
+.card {
+	background: white;
+	padding: 17px;
+	border-radius: 8px;
+	box-shadow: 0 2px 7px #00000012;
+}
+
+.card h3 {
+	margin-top: 0;
+	color: #234b70;
+}
+
+.hello p {
+	margin: 8px 0 0;
+}
+
+footer {
+	text-align: center;
+	padding: 20px;
+	color: #607080;
+}
+
+.dark {
+	background: #18232e;
+	color: #f0f3f5;
+}
+
+.dark .welcome,
+.dark .fact,
+.dark .card {
+	background: #293846;
+	color: #f0f3f5;
+}
+
+.dark .card h3 {
+	color: #9bd3f5;
+}
+
+.dark footer {
+	color: #c4d0da;
+}
